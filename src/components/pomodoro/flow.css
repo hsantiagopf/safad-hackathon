@@ -1,0 +1,1294 @@
+.flow-workspace {
+  width: min(94%, 1380px);
+  padding-top: 14px;
+}
+@media (max-width: 1240px) and (min-width: 768px) {
+  .flow-workspace {
+    width: 96%;
+  }
+}
+@media (max-height: 850px), (max-width: 767px) {
+  .flow-workspace {
+    padding-top: 8px;
+  }
+}
+.flow-dashboard {
+  :where(button, input, select, summary) {
+    scroll-margin-block: 82px;
+  }
+  --flow-fg-3: #99a9c1;
+  --flow-fg-2: #bfcbdf;
+  --flow-line: #ffffff16;
+  :focus-visible {
+    outline: 2px solid var(--flow-indigo-soft);
+    outline-offset: 3px;
+  }
+  .flow-header,
+  .prefs,
+  .chooser,
+  .missions summary,
+  .science small,
+  .tip-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .flow-header {
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .prefs {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .prefs button {
+    padding: 0 15px;
+    height: 43px;
+    min-width: 0;
+  }
+  .prefs button:last-child,
+  .prefs svg {
+    flex: none;
+  }
+  .prefs span {
+    max-width: 22vw;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .prefs button:first-child svg,
+  .prefs b {
+    color: var(--flow-indigo-soft);
+  }
+  .prefs b {
+    font-family: var(--font-mono);
+  }
+  .chooser {
+    padding: 15px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .chooser [role='group'] {
+    max-width: 100%;
+  }
+  .cockpit {
+    display: grid;
+  }
+  .clock {
+    container-type: inline-size;
+  }
+  .clock .flow-pill-phase {
+    font-size: clamp(10px, 2.76cqw, 13px);
+    max-width: 94%;
+  }
+  .clock .text-xs {
+    font-size: 14px;
+  }
+  .flow-stage .flow-segment,
+  .timer-toolbar button {
+    min-height: 36px;
+    font-size: 13px;
+  }
+  .flow-stage .flow-segment {
+    padding: 7px 11px;
+  }
+  .timer-toolbar {
+    gap: 8px;
+  }
+  .timer-tools {
+    gap: 7px;
+  }
+  .timer-tools button {
+    padding-inline: 10px;
+  }
+  .flow-stage .flow-segmented .is-on {
+    border-color: color-mix(in srgb, var(--phase) 65%, transparent);
+    background: color-mix(in srgb, var(--phase) 18%, transparent);
+    color: var(--phase-soft);
+  }
+  .flow-stage .flow-segmented .is-on span {
+    opacity: 1;
+  }
+  .extensions button {
+    min-height: 34px;
+  }
+  .controls > button:first-child {
+    font-size: 16px;
+  }
+  .monitor .phase-labels {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+  }
+  .science small,
+  .tip-actions {
+    color: var(--quiet);
+    margin-top: 9px;
+    font-size: 13px;
+    justify-content: space-between;
+  }
+  .science small {
+    justify-content: flex-start;
+  }
+  .science h5 {
+    color: var(--phase-soft);
+    font-weight: 700;
+    margin: 12px 0 6px;
+  }
+  .science p {
+    color: var(--flow-fg-2);
+    line-height: 1.55;
+  }
+  .monitor .flow-bar {
+    height: 7px;
+  }
+  .missions summary {
+    cursor: pointer;
+    color: #e4ebfa;
+    font-weight: 700;
+    list-style: none;
+  }
+  .missions summary span {
+    margin-left: auto;
+    font: 600 13px var(--font-mono);
+  }
+  .missions summary:after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border: solid #abb6cb;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    margin: 0 3px 4px;
+  }
+  .missions[open] summary:after {
+    transform: rotate(225deg);
+    margin-top: 6px;
+  }
+  .missions summary em {
+    font-size: 12px;
+    color: var(--flow-amber-soft);
+    font-style: normal;
+  }
+  .quest-body {
+    padding: 0 20px 15px;
+  }
+  @media (max-width: 1240px) {
+    .timer-toolbar button {
+      font-size: 12px;
+      padding-inline: 8px;
+    }
+  }
+  @media (max-width: 767px) {
+    .prefs {
+      width: 100%;
+      justify-content: space-between;
+    }
+    .prefs button {
+      font-size: 13px;
+      padding: 0 12px;
+    }
+    .timer-tools button span {
+      display: inline;
+    }
+    .controls > button:first-child {
+      min-width: 0;
+      flex: 1;
+    }
+    .controls > div {
+      order: 4;
+      width: 100%;
+      justify-content: center;
+    }
+    .controls > button:last-child {
+      height: 46px;
+    }
+  }
+  @media (max-width: 390px) {
+    .timer-tools button {
+      padding-inline: 5px;
+      gap: 4px;
+    }
+    .timer-tools {
+      gap: 4px;
+    }
+    .flow-segmented .flow-segment {
+      padding-inline: 7px;
+    }
+  }
+
+  & {
+    gap: 18px;
+    --quiet: #a9b6cd;
+    --jade: #60e5bd;
+    --softline: #ffffff14;
+  }
+  .flow-header {
+    min-height: 48px;
+  }
+  .flow-header [role='tablist'] {
+    background: none;
+    border: none;
+    gap: 25px;
+    padding: 0;
+    margin-left: 3px;
+  }
+  .flow-header [role='tablist'] button {
+    position: relative;
+    background: none;
+    border: none;
+    border-radius: 0;
+    color: #9caac2;
+    font-size: 15px;
+    font-weight: 650;
+    box-shadow: none;
+    padding: 0 3px;
+    min-height: 46px;
+  }
+  .flow-header [role='tablist'] button:hover,
+  .flow-header [role='tablist'] button.is-on {
+    color: #f5f6ff;
+  }
+  .flow-header [role='tablist'] button.is-on:after {
+    position: absolute;
+    content: '';
+    inset: auto 0 0;
+    height: 3px;
+    border-radius: 4px;
+    background: linear-gradient(100deg, #727aff, #ac86ff);
+  }
+  .flow-header [role='tablist'] button.is-on svg {
+    color: #adadff;
+  }
+  .prefs button:first-child,
+  .prefs button {
+    background: #101520;
+    border-color: #ffffff17;
+    color: #d5deee;
+    font-size: 14px;
+    font-weight: 650;
+    min-height: 42px;
+  }
+  .prefs button:first-child {
+    background: #14192a;
+    border-color: #ffffff1f;
+  }
+  .ribbon,
+  .ribbon button,
+  .rankinfo,
+  .metric > span,
+  .daily-goal,
+  .daily-goal label,
+  .daily-goal > div,
+  .xp,
+  .cap,
+  .subhead,
+  .intention,
+  .inline-edit,
+  .micro-task,
+  .micro-task button,
+  .add-task,
+  .science summary,
+  .bonus {
+    display: flex;
+    align-items: center;
+  }
+  .ribbon {
+    background: #0f1420;
+    border-radius: 19px;
+    border: 1px solid var(--softline);
+    padding: 18px 6px;
+    display: grid;
+    grid-template-columns: 1.8fr repeat(3, 1fr) 1.27fr;
+  }
+  .ribbon > * {
+    padding: 0 clamp(15px, 1.7vw, 28px);
+    gap: 13px;
+    position: relative;
+    min-width: 0;
+  }
+  .ribbon > * + *:before {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 42px;
+    background: var(--softline);
+    content: '';
+  }
+  .ribbon button,
+  .block-plan button,
+  .science summary,
+  .add-task {
+    cursor: pointer;
+    text-align: left;
+  }
+  .ribbon button {
+    min-height: 56px;
+    transition: filter 0.2s;
+  }
+  .ribbon button:hover {
+    filter: brightness(1.18);
+  }
+  .rank-shield,
+  .emblem {
+    flex: none;
+    filter: drop-shadow(0 3px 9px #21af9f31);
+    width: 51px;
+    height: 56px;
+  }
+  .emblem {
+    font-size: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: #1d253b;
+  }
+  .rankinfo,
+  .metric > span,
+  .daily-goal {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+  .rankinfo {
+    flex: 1;
+    min-width: 0;
+  }
+  .rankinfo > b {
+    line-height: 1.3;
+    font-size: 15px;
+    font-weight: 750;
+    letter-spacing: -0.28px;
+    overflow-wrap: anywhere;
+  }
+  .eyebrow,
+  .cap {
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #b2bdfd;
+  }
+  .xp {
+    gap: 11px;
+  }
+  .xp small {
+    font-size: 11.5px;
+    white-space: nowrap;
+    color: var(--quiet);
+    font-weight: 600;
+  }
+  .meter {
+    display: block;
+    overflow: hidden;
+    background: #242b3e;
+    border-radius: 12px;
+    height: 5px;
+  }
+  .xp .meter {
+    flex: 1;
+  }
+  .meter i {
+    display: block;
+    height: 100%;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #696cff, #b195ff);
+  }
+  .metric > i {
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    color: var(--accent);
+    width: 40px;
+    height: 40px;
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+  .metric small,
+  .daily-goal label {
+    font-weight: 600;
+    font-size: 13px;
+    color: #adbbd1;
+  }
+  .metric > span {
+    min-width: 0;
+  }
+  .metric b,
+  .daily-goal b {
+    font: 700 21px/1.24 var(--font-mono);
+    letter-spacing: -0.8px;
+    color: #f1f5ff;
+    white-space: nowrap;
+  }
+  .metric b {
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  .daily-goal {
+    gap: 6px;
+  }
+  .daily-goal label {
+    gap: 7px;
+  }
+  .daily-goal svg,
+  .daily-goal > div span {
+    color: var(--jade);
+  }
+  .daily-goal > div {
+    justify-content: space-between;
+    font: 600 13px var(--font-mono);
+  }
+  .daily-goal small {
+    font-size: 14px;
+    color: #afbed6;
+    font-weight: 550;
+    letter-spacing: -0.35px;
+  }
+  .daily-goal select {
+    margin-left: auto;
+    font-weight: 650;
+    font-size: 12px;
+    background: #191f30;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 2px 3px;
+    color: #d3deef;
+    max-width: 78px;
+  }
+  .daily-goal .meter i {
+    background: #55dbb3;
+  }
+  .flow-stage {
+    border-radius: 24px;
+    min-height: clamp(545px, calc(100svh - 288px), 795px);
+    background:
+      radial-gradient(
+        ellipse 58% 67% at 50% 45%,
+        color-mix(in srgb, var(--phase) 12%, transparent),
+        transparent 88%
+      ),
+      #0e1320;
+    padding: 22px 23px 29px;
+    gap: 10px;
+  }
+  .flow-stage:before {
+    height: 3px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      var(--phase) 18%,
+      var(--phase-2),
+      var(--phase) 82%,
+      transparent
+    );
+    box-shadow: none;
+  }
+  .cockpit {
+    grid-template-columns: minmax(0, 1.68fr) minmax(392px, 1fr);
+    gap: 20px;
+    align-items: stretch;
+  }
+  .cockpit aside {
+    gap: 16px;
+    min-width: 0;
+  }
+  .clock {
+    width: clamp(324px, min(100svh - 493px, 34vw), 516px);
+  }
+  .flow-stage .clock .flow-digits {
+    font-size: 22.2cqw;
+    text-shadow: 0 0 36px color-mix(in srgb, var(--phase) 40%, transparent);
+  }
+  .flow-stage .clock.overtime .flow-digits {
+    font-size: 18cqw;
+  }
+  .flow-stage .clock .flow-pill-phase {
+    border-color: transparent;
+    padding: 5px 12px;
+    letter-spacing: 0.09em;
+  }
+  .timer-tools > button {
+    background: transparent;
+    border-color: transparent;
+    color: #bfcbdf;
+  }
+  .timer-tools > button:last-child {
+    background: #171e30;
+    border-color: #ffffff16;
+    color: #e1e8fb;
+  }
+  .timer-tools button:hover,
+  .extensions button:hover {
+    background: #222c43;
+  }
+  .cockpit .extensions {
+    margin-top: -12px;
+    gap: 10px;
+  }
+  .extensions button {
+    background: #101625;
+    border-color: #ffffff17;
+    color: #bdc8dd;
+    border-radius: 11px;
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+  .controls {
+    margin-top: 6px;
+    gap: 14px;
+  }
+  .controls > .chest-status {
+    background: transparent;
+    border-color: transparent;
+    font-weight: 600;
+  }
+  .controls > button:first-child {
+    border-radius: 15px;
+    min-height: 54px;
+    min-width: 245px;
+  }
+  .cockpit .block-plan,
+  .cockpit .monitor {
+    padding: clamp(18px, 1.6vw, 26px);
+    border-radius: 21px;
+    background: #0f1420;
+  }
+  .cockpit .block-plan {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+  }
+  .cap {
+    gap: 9px;
+    line-height: 1.5;
+    color: #becbe1;
+    letter-spacing: 1.1px;
+  }
+  .cap svg {
+    color: var(--phase-soft);
+  }
+  .cap span {
+    margin-left: auto;
+    font-weight: 550;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 12.5px;
+    color: var(--quiet);
+  }
+  .intention {
+    font-size: clamp(18px, 1.45vw, 22px);
+    line-height: 1.4;
+    letter-spacing: -0.53px;
+    font-weight: 750;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 8px;
+    min-height: 39px;
+  }
+  .intention span {
+    overflow-wrap: anywhere;
+  }
+  .intention svg,
+  .remove {
+    color: #93a4bc;
+    flex: none;
+  }
+  .intention:hover svg,
+  .add-task:hover,
+  .science summary:hover {
+    color: #e5eaff;
+  }
+  .subhead {
+    margin: 18px 0 5px;
+    border-top: 1px solid var(--softline);
+    padding-top: 16px;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #bdcbe1;
+    font-weight: 650;
+  }
+  .subhead span {
+    font: 600 13px var(--font-mono);
+    color: var(--phase-soft);
+  }
+  .micro-task,
+  .micro-task button {
+    gap: 11px;
+    min-height: 42px;
+    font-size: 14px;
+    font-weight: 550;
+    line-height: 1.5;
+  }
+  .micro-task button:first-child {
+    flex: 1;
+    min-width: 0;
+  }
+  .micro-task span {
+    overflow-wrap: anywhere;
+  }
+  .micro-task i {
+    display: grid;
+    place-items: center;
+    flex: none;
+    border-radius: 6px;
+    border: 1.5px solid #8291a9;
+    width: 19px;
+    height: 19px;
+  }
+  .micro-task button:hover i {
+    border-color: var(--phase-soft);
+  }
+  .micro-task.done i {
+    background: var(--jade);
+    color: #063535;
+    border: none;
+  }
+  .micro-task.done span {
+    text-decoration: line-through;
+    color: var(--quiet);
+  }
+  .micro-task.current {
+    color: var(--phase-soft);
+  }
+  .micro-task.current i {
+    border-color: var(--phase-2);
+    background: color-mix(in srgb, var(--phase) 11%, transparent);
+  }
+  .remove {
+    justify-content: center;
+    width: 34px;
+  }
+  .remove:hover {
+    color: #ffa1ac;
+  }
+  .inline-edit {
+    gap: 7px;
+    margin-top: 9px;
+  }
+  .inline-edit input {
+    flex: 1;
+    min-width: 0;
+    font-size: 15px;
+    border: 1px solid var(--flow-line-strong);
+    background: #070c14;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  .inline-edit button {
+    display: grid;
+    place-items: center;
+    min-height: 40px;
+    min-width: 38px;
+    background: #222c46;
+    padding: 0 8px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 650;
+  }
+  .add-task,
+  .science summary,
+  .monitor .explain {
+    width: fit-content;
+    color: var(--phase-soft);
+    font-size: 13.5px;
+    gap: 8px;
+    font-weight: 650;
+    margin-top: 6px;
+    min-height: 34px;
+  }
+  .bonus {
+    font-size: 13px;
+    gap: 7px;
+    color: #f7cd65;
+    margin-top: 6px;
+  }
+  .cockpit .monitor {
+    background:
+      linear-gradient(125deg, color-mix(in srgb, var(--phase) 5%, transparent), transparent 75%), #0e1320;
+  }
+  .monitor h4 {
+    margin-top: 15px;
+    font-size: 19px;
+    letter-spacing: -0.35px;
+    font-weight: 750;
+    color: var(--phase-soft);
+  }
+  .monitor > p {
+    color: #b9c6dd;
+    margin-top: 6px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .monitor > .phase-track {
+    margin-top: 19px;
+  }
+  .monitor .phase-labels {
+    font-size: 12.5px;
+    margin-top: 8px;
+  }
+  .monitor .flow-bar {
+    background: #293147;
+  }
+  .cockpit .monitor > details.science {
+    margin-top: 11px;
+  }
+  .cockpit .monitor > details.science summary {
+    display: flex;
+    letter-spacing: 0;
+    font-size: 13.5px;
+  }
+  .cockpit .monitor > details.science summary:after {
+    display: none;
+  }
+  .science[open] summary svg:last-child {
+    transform: rotate(180deg);
+  }
+
+  .science .explain {
+    display: flex;
+    align-items: center;
+  }
+  .missions summary {
+    padding: 19px 23px;
+    font-size: 15px;
+  }
+  .missions summary svg {
+    color: #b6acff;
+  }
+  .missions summary:before {
+    display: none;
+  }
+  .missions summary span {
+    color: #bdc9e0;
+    font-size: 14px;
+  }
+  .cockpit:not([data-mode='focus']) .monitor {
+    order: -1;
+  }
+  @media (min-width: 1024px) and (max-height: 850px) {
+    &,
+    .cockpit aside,
+    .cockpit {
+      gap: 12px;
+    }
+    .ribbon {
+      padding-block: 11px;
+    }
+    .flow-stage {
+      min-height: clamp(474px, 100svh - 246px, 610px);
+      gap: 6px;
+      padding: 16px 18px 20px;
+    }
+    .clock {
+      width: clamp(284px, 100svh - 445px, 390px);
+    }
+    .cockpit .block-plan,
+    .cockpit .monitor {
+      padding: 15px 19px;
+    }
+    .cap {
+      font-size: 11.5px;
+    }
+    .intention {
+      margin-top: 5px;
+      font-size: 18px;
+      min-height: 30px;
+    }
+    .subhead {
+      margin: 10px 0 4px;
+      padding-top: 10px;
+    }
+    .micro-task,
+    .micro-task button {
+      min-height: 36px;
+      font-size: 13.5px;
+    }
+    .add-task,
+    .science summary {
+      margin: 0;
+      min-height: 30px;
+    }
+    .monitor h4 {
+      margin-top: 8px;
+      font-size: 17px;
+    }
+    .monitor > p {
+      font-size: 13.5px;
+      line-height: 1.48;
+    }
+    .cockpit .monitor > details.science {
+      margin-top: 6px;
+    }
+    .monitor > .phase-track {
+      margin-top: 11px;
+    }
+    .missions summary {
+      padding: 14px 18px;
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 1240px) {
+    .ribbon {
+      grid-template-columns: 1.7fr repeat(3, 1fr) 1.3fr;
+    }
+    .ribbon > * {
+      gap: 8px;
+      padding-inline: 13px;
+    }
+    .rankinfo > b {
+      font-size: 14px;
+    }
+    .metric b {
+      font-size: 18px;
+    }
+    .metric i {
+      width: 34px;
+      height: 35px;
+    }
+    .daily-goal {
+      gap: 4px;
+    }
+    .cockpit {
+      grid-template-columns: minmax(0, 1.65fr) minmax(355px, 1fr);
+      gap: 13px;
+    }
+    .flow-stage {
+      padding-inline: 13px;
+    }
+    .controls > button:first-child {
+      min-width: 0;
+    }
+    .controls {
+      gap: 6px;
+    }
+    .daily-goal label {
+      font-size: 12px;
+      gap: 4px;
+    }
+    .rank-shield {
+      width: 42px;
+    }
+    .xp small {
+      font-size: 11px;
+    }
+    .timer-toolbar {
+      justify-content: center;
+    }
+  }
+  @media (max-width: 1023px) {
+    .cockpit {
+      grid-template-columns: 1fr;
+    }
+    .flow-stage {
+      min-height: auto;
+      gap: 15px;
+    }
+    .clock {
+      width: min(440px, 78vw);
+    }
+    .ribbon {
+      grid-template-columns: repeat(3, 1fr) 1.33fr;
+      padding: 10px;
+      row-gap: 10px;
+    }
+    .rank {
+      grid-column: 1/-1;
+      justify-content: center;
+      border-bottom: 1px solid var(--softline);
+      padding-bottom: 10px;
+      gap: 15px;
+    }
+    .rankinfo {
+      max-width: 400px;
+    }
+    .metric:nth-child(2):before {
+      display: none;
+    }
+    .flow-header [role='tablist'] {
+      gap: 10px;
+    }
+    .flow-header [role='tablist'] button {
+      font-size: 14px;
+      gap: 6px;
+    }
+    .prefs button {
+      padding-inline: 10px;
+    }
+    .timer-toolbar {
+      justify-content: space-between;
+    }
+    & {
+      gap: 13px;
+    }
+  }
+  @media (max-width: 767px) {
+    & {
+      gap: 10px;
+    }
+    .flow-header [role='tablist'] {
+      width: 100%;
+      justify-content: space-between;
+      margin: 0;
+      gap: 4px;
+    }
+    .flow-header [role='tablist'] button {
+      min-height: 41px;
+      font-size: 13px;
+    }
+    .flow-header [role='tablist'] button svg {
+      width: 15px;
+    }
+    .prefs button {
+      min-height: 37px;
+      height: 37px;
+    }
+    .flow-header {
+      gap: 6px;
+    }
+    .prefs span {
+      max-width: 34vw;
+    }
+    .prefs button:first-child {
+      padding-inline: 8px;
+      gap: 5px;
+    }
+    .prefs button {
+      font-size: 13px;
+    }
+    .ribbon .rank {
+      min-height: 44px;
+    }
+    .cockpit .controls .chest-status {
+      padding: 4px 6px;
+    }
+    .intention {
+      min-height: 44px;
+    }
+
+    .ribbon {
+      grid-template-columns: repeat(3, 1fr);
+      padding: 6px 7px;
+      row-gap: 4px;
+    }
+    .ribbon > * {
+      padding-inline: 4px;
+    }
+    .rank {
+      grid-column: 1/3;
+      border: none;
+      padding-bottom: 0;
+      gap: 7px;
+    }
+    .rank-shield,
+    .emblem {
+      width: 34px;
+      height: 40px;
+    }
+    .rankinfo {
+      gap: 3px;
+    }
+    .rankinfo > b {
+      font-size: 12px;
+      line-height: 1.3;
+    }
+    .xp small {
+      font-size: 10px;
+    }
+    .xp {
+      gap: 5px;
+    }
+    .xp i.meter {
+      height: 3px;
+    }
+    .eyebrow {
+      font-size: 10px;
+    }
+    .daily-goal {
+      grid-area: 1/3;
+      gap: 4px;
+      padding-inline: 7px;
+    }
+    .daily-goal label svg,
+    .daily-goal > div span {
+      display: none;
+    }
+    .daily-goal label {
+      font-size: 11px;
+    }
+    .daily-goal select {
+      color: transparent;
+      width: 20px;
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+    }
+    .daily-goal option {
+      color: white;
+    }
+    .daily-goal label:after {
+      content: '⌄';
+      margin-left: auto;
+    }
+    .daily-goal:focus-within {
+      outline: 2px solid #928dff;
+    }
+    .daily-goal b {
+      font-size: 15px;
+    }
+    .daily-goal b small {
+      font-size: 11px;
+    }
+    .ribbon button.metric {
+      min-height: 36px;
+      justify-content: center;
+      gap: 6px;
+    }
+    .metric > span {
+      gap: 0;
+    }
+    .metric small {
+      font-size: 10.5px;
+    }
+    .metric b {
+      font-size: 13px;
+      letter-spacing: -0.3px;
+    }
+    .metric i {
+      width: 24px;
+      height: 26px;
+      border-radius: 8px;
+    }
+    .metric i svg {
+      width: 15px;
+    }
+    .ribbon > .metric:before {
+      height: 24px;
+    }
+    .flow-stage {
+      padding: 12px 9px;
+      gap: 9px;
+    }
+    .timer-toolbar {
+      justify-content: center;
+      gap: 6px;
+    }
+    .flow-stage .clock {
+      width: clamp(226px, min(73vw, 100svh - 537px), 345px);
+    }
+    .flow-stage .clock .flow-digits {
+      font-size: 22cqw;
+    }
+    .flow-stage .clock .flow-pill-phase {
+      padding: 4px 6px;
+      letter-spacing: 0.045em;
+      font-size: clamp(8.5px, 3.5cqw, 11px);
+    }
+    .flow-stage .clock .text-xs {
+      font-size: 12px;
+    }
+    .clock .mt-3 {
+      margin-top: 8px;
+    }
+    .controls {
+      width: 100%;
+      gap: 7px;
+      margin-top: 0;
+    }
+    .controls > button:first-child {
+      min-height: 47px;
+      padding: 12px 8px;
+      font-size: 14px;
+    }
+    .controls > div {
+      font-size: 12px;
+      padding: 5px;
+    }
+    .cockpit .extensions {
+      margin-top: -6px;
+    }
+    .cockpit .extensions button {
+      padding: 5px 8px;
+      font-size: 12px;
+    }
+    .cockpit aside {
+      gap: 12px;
+    }
+    .cap {
+      font-size: 11px;
+    }
+    .micro-task button {
+      min-height: 44px;
+    }
+    .block-plan .intention {
+      font-size: 18px;
+    }
+    .cockpit .monitor,
+    .cockpit .block-plan {
+      padding: 17px;
+    }
+    .cockpit .monitor .phase-labels {
+      font-size: 11px;
+    }
+  }
+  @media (max-width: 360px) {
+    .flow-header [role='tablist'] button svg,
+    .rank-shield,
+    .emblem {
+      display: none;
+    }
+    .metric i {
+      background: none;
+      width: 16px;
+    }
+    .ribbon > * {
+      padding-inline: 3px;
+    }
+    .timer-tools button {
+      font-size: 11px;
+    }
+    .cap span {
+      font-size: 11px;
+    }
+    .prefs button {
+      font-size: 12px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ribbon button {
+      transition: none;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .cockpit {
+      align-items: start;
+    }
+    .cockpit .flow-stage {
+      position: sticky;
+      top: 76px;
+      min-height: clamp(539px, 100svh - 290px, 800px);
+    }
+    .cockpit aside {
+      min-height: clamp(539px, 100svh - 290px, 800px);
+    }
+    .clock {
+      width: clamp(315px, min(100svh - 509px, 34vw), 516px);
+    }
+    .cockpit .block-plan {
+      flex: 0 0 auto;
+      min-height: clamp(260px, 100svh - 654px, 325px);
+    }
+    .cockpit .monitor {
+      flex: 1 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .cockpit .monitor .phase-track {
+      margin-top: 17px;
+    }
+    .cockpit .monitor > details.science {
+      margin-top: 6px;
+    }
+    .cockpit .monitor .science summary {
+      margin-top: 4px;
+    }
+  }
+  @media (min-width: 1024px) and (max-height: 850px) {
+    .cockpit .flow-stage,
+    .cockpit aside {
+      min-height: clamp(463px, 100svh - 244px, 606px);
+    }
+    .clock {
+      width: clamp(264px, min(100svh - 442px, 32vw), 402px);
+    }
+    .cockpit .block-plan {
+      min-height: 0;
+      padding-block: 13px;
+    }
+    .cockpit .monitor {
+      padding-block: 13px;
+    }
+    .cockpit .monitor .phase-track {
+      margin-top: 9px;
+    }
+    .block-plan > .intention {
+      margin-top: 4px;
+      min-height: 29px;
+    }
+    .block-plan .subhead {
+      margin: 9px 0 2px;
+      padding-top: 9px;
+    }
+    .block-plan .micro-task,
+    .block-plan .micro-task button {
+      min-height: 36px;
+    }
+    .block-plan .add-task,
+    .cockpit .monitor .science summary {
+      min-height: 30px;
+      margin-top: 1px;
+    }
+    .missions summary {
+      padding-block: 12px;
+    }
+    .cockpit .monitor > details.science {
+      margin-top: 3px;
+    }
+  }
+  @media (max-width: 767px) {
+    .flow-stage .clock {
+      width: clamp(211px, min(74vw, 100svh - 588px - env(safe-area-inset-bottom)), 355px);
+    }
+
+    .cockpit .flow-stage {
+      padding-block: 10px;
+      gap: 8px;
+    }
+    .cockpit .extensions {
+      margin-block: -5px 0;
+    }
+    .cockpit .controls {
+      gap: 2px 7px;
+    }
+
+    .cockpit .flow-stage .controls button:first-child {
+      min-height: 46px;
+      padding-block: 11px;
+    }
+  }
+  @media (min-width: 1024px) and (max-width: 1120px) and (max-height: 800px) {
+    .cockpit .clock {
+      width: clamp(250px, 100svh - 462px, 326px);
+    }
+  }
+  @media (max-height: 680px) {
+    .cockpit .flow-stage {
+      position: relative;
+      top: auto;
+    }
+  }
+  .cockpit .clock .flow-digits {
+    font-variant-numeric: tabular-nums;
+  }
+  .monitor .science > summary::-webkit-details-marker {
+    display: none;
+  }
+  .monitor .science h5 {
+    font-size: 15px;
+  }
+  .monitor .science p {
+    font-size: 13.5px;
+  }
+  .block-plan button:focus-visible,
+  .block-plan input:focus-visible {
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}

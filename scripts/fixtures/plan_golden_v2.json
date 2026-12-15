@@ -1,0 +1,2430 @@
+{
+ "cross_1": {
+  "activeExamsCount": 6,
+  "todayPlan": [
+   {
+    "examId": "g5",
+    "subject": "Química",
+    "title": "P5",
+    "color": "rose",
+    "diffDays": 1.3,
+    "pendingCount": 3,
+    "urgencyScore": 2.4,
+    "priority": "urgent",
+    "priorityLabel": "Urgente",
+    "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "suggestedHoursToday": 2.5,
+    "nextTopicId": "g5-0",
+    "nextTopic": "g5 tema 0"
+   },
+   {
+    "examId": "g1",
+    "subject": "Cálculo",
+    "title": "P1",
+    "color": "indigo",
+    "diffDays": 2.3,
+    "pendingCount": 2,
+    "urgencyScore": 0.89,
+    "priority": "urgent",
+    "priorityLabel": "Urgente",
+    "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "suggestedHoursToday": 1,
+    "nextTopicId": "g1-2",
+    "nextTopic": "g1 tema 2"
+   },
+   {
+    "examId": "g2",
+    "subject": "Estructuras",
+    "title": "P2",
+    "color": "emerald",
+    "diffDays": 6.6,
+    "pendingCount": 2,
+    "urgencyScore": 0.3,
+    "priority": "normal",
+    "priorityLabel": "Moderado",
+    "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
+    "suggestedHoursToday": 0.5,
+    "nextTopicId": "g2-3",
+    "nextTopic": "g2 tema 3"
+   },
+   {
+    "examId": "g3",
+    "subject": "Física",
+    "title": "P3",
+    "color": "amber",
+    "diffDays": 14.4,
+    "pendingCount": 3,
+    "urgencyScore": 0.21,
+    "priority": "relaxed",
+    "priorityLabel": "Holgado",
+    "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+    "suggestedHoursToday": 0.5,
+    "nextTopicId": "g3-1",
+    "nextTopic": "g3 tema 1"
+   },
+   {
+    "examId": "g4",
+    "subject": "Bases",
+    "title": "P4",
+    "color": "purple",
+    "diffDays": 24.2,
+    "pendingCount": 3,
+    "urgencyScore": 0.12,
+    "priority": "relaxed",
+    "priorityLabel": "Holgado",
+    "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+    "suggestedHoursToday": 0.5,
+    "nextTopicId": "g4-1",
+    "nextTopic": "g4 tema 1"
+   }
+  ],
+  "totalHoursToday": 5,
+  "heatmapDays": [
+   {
+    "dayIndex": 0,
+    "dayName": "Hoy",
+    "formattedDate": "19 nov",
+    "hours": 3.9,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Química",
+      "color": "rose",
+      "hours": 2.4
+     },
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 0.9
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.3
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.2
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.1
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 1,
+    "dayName": "Mañana",
+    "formattedDate": "20 nov",
+    "hours": 3.9,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Química",
+      "color": "rose",
+      "hours": 2.4
+     },
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 0.9
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.3
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.2
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.1
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g5",
+      "subject": "Química",
+      "title": "P5",
+      "color": "rose",
+      "targetDate": "2026-11-20T18:00:00.000Z",
+      "createdAt": "2026-11-16T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g5-0",
+        "text": "g5 tema 0",
+        "completed": false
+       },
+       {
+        "id": "g5-1",
+        "text": "g5 tema 1",
+        "completed": false
+       },
+       {
+        "id": "g5-2",
+        "text": "g5 tema 2",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 2,
+    "dayName": "sáb",
+    "formattedDate": "21 nov",
+    "hours": 1.5,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 0.9
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.3
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.2
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.1
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g1",
+      "subject": "Cálculo",
+      "title": "P1",
+      "color": "indigo",
+      "targetDate": "2026-11-21T18:00:00.000Z",
+      "createdAt": "2026-11-12T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g1-0",
+        "text": "g1 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g1-1",
+        "text": "g1 tema 1",
+        "completed": true
+       },
+       {
+        "id": "g1-2",
+        "text": "g1 tema 2",
+        "completed": false
+       },
+       {
+        "id": "g1-3",
+        "text": "g1 tema 3",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 3,
+    "dayName": "dom",
+    "formattedDate": "22 nov",
+    "hours": 0.6,
+    "loadLevel": "low",
+    "statusClass": "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.3
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.2
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.1
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 4,
+    "dayName": "lun",
+    "formattedDate": "23 nov",
+    "hours": 0.6,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.3
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.2
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.1
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g6",
+      "subject": "Historia",
+      "title": "Todo hecho",
+      "color": "sky",
+      "targetDate": "2026-11-23T16:00:00.000Z",
+      "createdAt": "2026-11-16T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g6-0",
+        "text": "g6 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g6-1",
+        "text": "g6 tema 1",
+        "completed": true
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 5,
+    "dayName": "mar",
+    "formattedDate": "24 nov",
+    "hours": 0.6,
+    "loadLevel": "low",
+    "statusClass": "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.3
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.2
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.1
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 6,
+    "dayName": "mié",
+    "formattedDate": "25 nov",
+    "hours": 0.6,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.3
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.2
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.1
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g2",
+      "subject": "Estructuras",
+      "title": "P2",
+      "color": "emerald",
+      "targetDate": "2026-11-26T02:00:00.000Z",
+      "createdAt": "2026-11-09T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g2-0",
+        "text": "g2 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g2-1",
+        "text": "g2 tema 1",
+        "completed": true
+       },
+       {
+        "id": "g2-2",
+        "text": "g2 tema 2",
+        "completed": true
+       },
+       {
+        "id": "g2-3",
+        "text": "g2 tema 3",
+        "completed": false
+       },
+       {
+        "id": "g2-4",
+        "text": "g2 tema 4",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   }
+  ],
+  "unifiedTimeline": [
+   {
+    "id": "g5-g5-0",
+    "topicId": "g5-0",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 0",
+    "completed": false,
+    "daysToAdd": 0.21666666666666667,
+    "targetTime": "2026-11-19T17:12:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g1-g1-2",
+    "topicId": "g1-2",
+    "examId": "g1",
+    "subject": "Cálculo",
+    "examTitle": "P1",
+    "color": "indigo",
+    "topicText": "g1 tema 2",
+    "completed": false,
+    "daysToAdd": 0.575,
+    "targetTime": "2026-11-20T01:48:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g5-g5-1",
+    "topicId": "g5-1",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 1",
+    "completed": false,
+    "daysToAdd": 0.65,
+    "targetTime": "2026-11-20T03:36:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g5-g5-2",
+    "topicId": "g5-2",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 2",
+    "completed": false,
+    "daysToAdd": 1.0833333333333335,
+    "targetTime": "2026-11-20T14:00:00.000Z",
+    "dateLabel": "vie, 20 nov",
+    "relativeLabel": "En ~1d"
+   },
+   {
+    "id": "g2-g2-3",
+    "topicId": "g2-3",
+    "examId": "g2",
+    "subject": "Estructuras",
+    "examTitle": "P2",
+    "color": "emerald",
+    "topicText": "g2 tema 3",
+    "completed": false,
+    "daysToAdd": 1.65,
+    "targetTime": "2026-11-21T03:36:00.000Z",
+    "dateLabel": "vie, 20 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g1-g1-3",
+    "topicId": "g1-3",
+    "examId": "g1",
+    "subject": "Cálculo",
+    "examTitle": "P1",
+    "color": "indigo",
+    "topicText": "g1 tema 3",
+    "completed": false,
+    "daysToAdd": 1.7249999999999999,
+    "targetTime": "2026-11-21T05:24:00.000Z",
+    "dateLabel": "sáb, 21 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g3-g3-1",
+    "topicId": "g3-1",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 1",
+    "completed": false,
+    "daysToAdd": 2.4,
+    "targetTime": "2026-11-21T21:36:00.000Z",
+    "dateLabel": "sáb, 21 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g4-g4-1",
+    "topicId": "g4-1",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 1",
+    "completed": false,
+    "daysToAdd": 4.033333333333333,
+    "targetTime": "2026-11-23T12:48:00.000Z",
+    "dateLabel": "lun, 23 nov",
+    "relativeLabel": "En ~4d"
+   },
+   {
+    "id": "g2-g2-4",
+    "topicId": "g2-4",
+    "examId": "g2",
+    "subject": "Estructuras",
+    "examTitle": "P2",
+    "color": "emerald",
+    "topicText": "g2 tema 4",
+    "completed": false,
+    "daysToAdd": 4.949999999999999,
+    "targetTime": "2026-11-24T10:48:00.000Z",
+    "dateLabel": "mar, 24 nov",
+    "relativeLabel": "En ~5d"
+   },
+   {
+    "id": "g3-g3-2",
+    "topicId": "g3-2",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 2",
+    "completed": false,
+    "daysToAdd": 7.199999999999999,
+    "targetTime": "2026-11-26T16:48:00.000Z",
+    "dateLabel": "jue, 26 nov",
+    "relativeLabel": "En ~7d"
+   },
+   {
+    "id": "g3-g3-3",
+    "topicId": "g3-3",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 3",
+    "completed": false,
+    "daysToAdd": 12,
+    "targetTime": "2026-12-01T12:00:00.000Z",
+    "dateLabel": "mar, 1 dic",
+    "relativeLabel": "En ~12d"
+   },
+   {
+    "id": "g4-g4-2",
+    "topicId": "g4-2",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 2",
+    "completed": false,
+    "daysToAdd": 12.1,
+    "targetTime": "2026-12-01T14:24:00.000Z",
+    "dateLabel": "mar, 1 dic",
+    "relativeLabel": "En ~12d"
+   },
+   {
+    "id": "g4-g4-3",
+    "topicId": "g4-3",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 3",
+    "completed": false,
+    "daysToAdd": 20.166666666666664,
+    "targetTime": "2026-12-09T16:00:00.000Z",
+    "dateLabel": "mié, 9 dic",
+    "relativeLabel": "En ~20d"
+   }
+  ],
+  "overloadAlert": null,
+  "totalTopicsAcrossExams": 22,
+  "completedTopicsAcrossExams": 9,
+  "savedHours": 9
+ },
+ "pace_1": [
+  {
+   "diffDays": 2.3,
+   "diffHours": 54,
+   "totalTopics": 4,
+   "completedTopics": 2,
+   "pendingTopicsCount": 2,
+   "totalStudyHoursNeeded": 2,
+   "hoursPerDay": 0.9,
+   "topicsPerDay": 0.9,
+   "daysPerTopic": 1.1,
+   "schedulePlan": [
+    {
+     "id": "g1-2",
+     "topic": "g1 tema 2",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g1-3",
+     "topic": "g1 tema 3",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 6.6,
+   "diffHours": 158,
+   "totalTopics": 5,
+   "completedTopics": 3,
+   "pendingTopicsCount": 2,
+   "totalStudyHoursNeeded": 2,
+   "hoursPerDay": 0.3,
+   "topicsPerDay": 0.3,
+   "daysPerTopic": 3.3,
+   "schedulePlan": [
+    {
+     "id": "g2-3",
+     "topic": "g2 tema 3",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    },
+    {
+     "id": "g2-4",
+     "topic": "g2 tema 4",
+     "completed": false,
+     "suggestedDate": "mar, 24 nov"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 14.4,
+   "diffHours": 345,
+   "totalTopics": 4,
+   "completedTopics": 1,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 3,
+   "hoursPerDay": 0.2,
+   "topicsPerDay": 0.2,
+   "daysPerTopic": 4.8,
+   "schedulePlan": [
+    {
+     "id": "g3-1",
+     "topic": "g3 tema 1",
+     "completed": false,
+     "suggestedDate": "sáb, 21 nov"
+    },
+    {
+     "id": "g3-2",
+     "topic": "g3 tema 2",
+     "completed": false,
+     "suggestedDate": "jue, 26 nov"
+    },
+    {
+     "id": "g3-3",
+     "topic": "g3 tema 3",
+     "completed": false,
+     "suggestedDate": "mar, 1 dic"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 24.2,
+   "diffHours": 580,
+   "totalTopics": 4,
+   "completedTopics": 1,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 3,
+   "hoursPerDay": 0.1,
+   "topicsPerDay": 0.1,
+   "daysPerTopic": 8.1,
+   "schedulePlan": [
+    {
+     "id": "g4-1",
+     "topic": "g4 tema 1",
+     "completed": false,
+     "suggestedDate": "lun, 23 nov"
+    },
+    {
+     "id": "g4-2",
+     "topic": "g4 tema 2",
+     "completed": false,
+     "suggestedDate": "mar, 1 dic"
+    },
+    {
+     "id": "g4-3",
+     "topic": "g4 tema 3",
+     "completed": false,
+     "suggestedDate": "mié, 9 dic"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 1.3,
+   "diffHours": 30,
+   "totalTopics": 3,
+   "completedTopics": 0,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 3,
+   "hoursPerDay": 2.4,
+   "topicsPerDay": 2.4,
+   "daysPerTopic": 0.4,
+   "schedulePlan": [
+    {
+     "id": "g5-0",
+     "topic": "g5 tema 0",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g5-1",
+     "topic": "g5 tema 1",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g5-2",
+     "topic": "g5 tema 2",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": true
+  },
+  {
+   "diffDays": 4.2,
+   "diffHours": 100,
+   "totalTopics": 2,
+   "completedTopics": 2,
+   "pendingTopicsCount": 0,
+   "totalStudyHoursNeeded": 0,
+   "hoursPerDay": 0,
+   "topicsPerDay": 0,
+   "daysPerTopic": 0,
+   "schedulePlan": [],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 0,
+   "diffHours": 0,
+   "totalTopics": 1,
+   "completedTopics": 0,
+   "pendingTopicsCount": 1,
+   "totalStudyHoursNeeded": 1,
+   "hoursPerDay": 1,
+   "topicsPerDay": 1,
+   "daysPerTopic": 0,
+   "schedulePlan": [
+    {
+     "id": "g7-0",
+     "topic": "g7 tema 0",
+     "completed": false,
+     "suggestedDate": "¡Examen inminente!"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 1.7,
+   "diffHours": 40,
+   "totalTopics": 1,
+   "completedTopics": 0,
+   "pendingTopicsCount": 1,
+   "totalStudyHoursNeeded": 1,
+   "hoursPerDay": 0.6,
+   "topicsPerDay": 0.6,
+   "daysPerTopic": 1.7,
+   "schedulePlan": [
+    {
+     "id": "g8-0",
+     "topic": "g8 tema 0",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": false
+  }
+ ],
+ "cross_2": {
+  "activeExamsCount": 6,
+  "todayPlan": [
+   {
+    "examId": "g5",
+    "subject": "Química",
+    "title": "P5",
+    "color": "rose",
+    "diffDays": 1.3,
+    "pendingCount": 3,
+    "urgencyScore": 2.4,
+    "priority": "urgent",
+    "priorityLabel": "Urgente",
+    "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "suggestedHoursToday": 5,
+    "nextTopicId": "g5-0",
+    "nextTopic": "g5 tema 0"
+   },
+   {
+    "examId": "g1",
+    "subject": "Cálculo",
+    "title": "P1",
+    "color": "indigo",
+    "diffDays": 2.3,
+    "pendingCount": 2,
+    "urgencyScore": 0.89,
+    "priority": "urgent",
+    "priorityLabel": "Urgente",
+    "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "suggestedHoursToday": 2,
+    "nextTopicId": "g1-2",
+    "nextTopic": "g1 tema 2"
+   },
+   {
+    "examId": "g2",
+    "subject": "Estructuras",
+    "title": "P2",
+    "color": "emerald",
+    "diffDays": 6.6,
+    "pendingCount": 2,
+    "urgencyScore": 0.3,
+    "priority": "normal",
+    "priorityLabel": "Moderado",
+    "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
+    "suggestedHoursToday": 0.5,
+    "nextTopicId": "g2-3",
+    "nextTopic": "g2 tema 3"
+   },
+   {
+    "examId": "g3",
+    "subject": "Física",
+    "title": "P3",
+    "color": "amber",
+    "diffDays": 14.4,
+    "pendingCount": 3,
+    "urgencyScore": 0.21,
+    "priority": "relaxed",
+    "priorityLabel": "Holgado",
+    "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+    "suggestedHoursToday": 0.5,
+    "nextTopicId": "g3-1",
+    "nextTopic": "g3 tema 1"
+   },
+   {
+    "examId": "g4",
+    "subject": "Bases",
+    "title": "P4",
+    "color": "purple",
+    "diffDays": 24.2,
+    "pendingCount": 3,
+    "urgencyScore": 0.12,
+    "priority": "relaxed",
+    "priorityLabel": "Holgado",
+    "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+    "suggestedHoursToday": 0.5,
+    "nextTopicId": "g4-1",
+    "nextTopic": "g4 tema 1"
+   }
+  ],
+  "totalHoursToday": 8.5,
+  "heatmapDays": [
+   {
+    "dayIndex": 0,
+    "dayName": "Hoy",
+    "formattedDate": "19 nov",
+    "hours": 7.8,
+    "loadLevel": "high",
+    "statusClass": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "contributingExams": [
+     {
+      "subject": "Química",
+      "color": "rose",
+      "hours": 4.8
+     },
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 1.8
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.6
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.4
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.2
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 1,
+    "dayName": "Mañana",
+    "formattedDate": "20 nov",
+    "hours": 7.8,
+    "loadLevel": "high",
+    "statusClass": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "contributingExams": [
+     {
+      "subject": "Química",
+      "color": "rose",
+      "hours": 4.8
+     },
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 1.8
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.6
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.4
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.2
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g5",
+      "subject": "Química",
+      "title": "P5",
+      "color": "rose",
+      "targetDate": "2026-11-20T18:00:00.000Z",
+      "createdAt": "2026-11-16T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g5-0",
+        "text": "g5 tema 0",
+        "completed": false
+       },
+       {
+        "id": "g5-1",
+        "text": "g5 tema 1",
+        "completed": false
+       },
+       {
+        "id": "g5-2",
+        "text": "g5 tema 2",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 2,
+    "dayName": "sáb",
+    "formattedDate": "21 nov",
+    "hours": 3,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 1.8
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.6
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.4
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.2
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g1",
+      "subject": "Cálculo",
+      "title": "P1",
+      "color": "indigo",
+      "targetDate": "2026-11-21T18:00:00.000Z",
+      "createdAt": "2026-11-12T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g1-0",
+        "text": "g1 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g1-1",
+        "text": "g1 tema 1",
+        "completed": true
+       },
+       {
+        "id": "g1-2",
+        "text": "g1 tema 2",
+        "completed": false
+       },
+       {
+        "id": "g1-3",
+        "text": "g1 tema 3",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 3,
+    "dayName": "dom",
+    "formattedDate": "22 nov",
+    "hours": 1.2,
+    "loadLevel": "low",
+    "statusClass": "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.6
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.4
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.2
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 4,
+    "dayName": "lun",
+    "formattedDate": "23 nov",
+    "hours": 1.2,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.6
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.4
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.2
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g6",
+      "subject": "Historia",
+      "title": "Todo hecho",
+      "color": "sky",
+      "targetDate": "2026-11-23T16:00:00.000Z",
+      "createdAt": "2026-11-16T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g6-0",
+        "text": "g6 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g6-1",
+        "text": "g6 tema 1",
+        "completed": true
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 5,
+    "dayName": "mar",
+    "formattedDate": "24 nov",
+    "hours": 1.2,
+    "loadLevel": "low",
+    "statusClass": "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.6
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.4
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.2
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 6,
+    "dayName": "mié",
+    "formattedDate": "25 nov",
+    "hours": 1.2,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 0.6
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.4
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.2
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g2",
+      "subject": "Estructuras",
+      "title": "P2",
+      "color": "emerald",
+      "targetDate": "2026-11-26T02:00:00.000Z",
+      "createdAt": "2026-11-09T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g2-0",
+        "text": "g2 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g2-1",
+        "text": "g2 tema 1",
+        "completed": true
+       },
+       {
+        "id": "g2-2",
+        "text": "g2 tema 2",
+        "completed": true
+       },
+       {
+        "id": "g2-3",
+        "text": "g2 tema 3",
+        "completed": false
+       },
+       {
+        "id": "g2-4",
+        "text": "g2 tema 4",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   }
+  ],
+  "unifiedTimeline": [
+   {
+    "id": "g5-g5-0",
+    "topicId": "g5-0",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 0",
+    "completed": false,
+    "daysToAdd": 0.21666666666666667,
+    "targetTime": "2026-11-19T17:12:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g1-g1-2",
+    "topicId": "g1-2",
+    "examId": "g1",
+    "subject": "Cálculo",
+    "examTitle": "P1",
+    "color": "indigo",
+    "topicText": "g1 tema 2",
+    "completed": false,
+    "daysToAdd": 0.575,
+    "targetTime": "2026-11-20T01:48:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g5-g5-1",
+    "topicId": "g5-1",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 1",
+    "completed": false,
+    "daysToAdd": 0.65,
+    "targetTime": "2026-11-20T03:36:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g5-g5-2",
+    "topicId": "g5-2",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 2",
+    "completed": false,
+    "daysToAdd": 1.0833333333333335,
+    "targetTime": "2026-11-20T14:00:00.000Z",
+    "dateLabel": "vie, 20 nov",
+    "relativeLabel": "En ~1d"
+   },
+   {
+    "id": "g2-g2-3",
+    "topicId": "g2-3",
+    "examId": "g2",
+    "subject": "Estructuras",
+    "examTitle": "P2",
+    "color": "emerald",
+    "topicText": "g2 tema 3",
+    "completed": false,
+    "daysToAdd": 1.65,
+    "targetTime": "2026-11-21T03:36:00.000Z",
+    "dateLabel": "vie, 20 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g1-g1-3",
+    "topicId": "g1-3",
+    "examId": "g1",
+    "subject": "Cálculo",
+    "examTitle": "P1",
+    "color": "indigo",
+    "topicText": "g1 tema 3",
+    "completed": false,
+    "daysToAdd": 1.7249999999999999,
+    "targetTime": "2026-11-21T05:24:00.000Z",
+    "dateLabel": "sáb, 21 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g3-g3-1",
+    "topicId": "g3-1",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 1",
+    "completed": false,
+    "daysToAdd": 2.4,
+    "targetTime": "2026-11-21T21:36:00.000Z",
+    "dateLabel": "sáb, 21 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g4-g4-1",
+    "topicId": "g4-1",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 1",
+    "completed": false,
+    "daysToAdd": 4.033333333333333,
+    "targetTime": "2026-11-23T12:48:00.000Z",
+    "dateLabel": "lun, 23 nov",
+    "relativeLabel": "En ~4d"
+   },
+   {
+    "id": "g2-g2-4",
+    "topicId": "g2-4",
+    "examId": "g2",
+    "subject": "Estructuras",
+    "examTitle": "P2",
+    "color": "emerald",
+    "topicText": "g2 tema 4",
+    "completed": false,
+    "daysToAdd": 4.949999999999999,
+    "targetTime": "2026-11-24T10:48:00.000Z",
+    "dateLabel": "mar, 24 nov",
+    "relativeLabel": "En ~5d"
+   },
+   {
+    "id": "g3-g3-2",
+    "topicId": "g3-2",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 2",
+    "completed": false,
+    "daysToAdd": 7.199999999999999,
+    "targetTime": "2026-11-26T16:48:00.000Z",
+    "dateLabel": "jue, 26 nov",
+    "relativeLabel": "En ~7d"
+   },
+   {
+    "id": "g3-g3-3",
+    "topicId": "g3-3",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 3",
+    "completed": false,
+    "daysToAdd": 12,
+    "targetTime": "2026-12-01T12:00:00.000Z",
+    "dateLabel": "mar, 1 dic",
+    "relativeLabel": "En ~12d"
+   },
+   {
+    "id": "g4-g4-2",
+    "topicId": "g4-2",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 2",
+    "completed": false,
+    "daysToAdd": 12.1,
+    "targetTime": "2026-12-01T14:24:00.000Z",
+    "dateLabel": "mar, 1 dic",
+    "relativeLabel": "En ~12d"
+   },
+   {
+    "id": "g4-g4-3",
+    "topicId": "g4-3",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 3",
+    "completed": false,
+    "daysToAdd": 20.166666666666664,
+    "targetTime": "2026-12-09T16:00:00.000Z",
+    "dateLabel": "mié, 9 dic",
+    "relativeLabel": "En ~20d"
+   }
+  ],
+  "overloadAlert": {
+   "dayName": "Mañana",
+   "hours": 7.8,
+   "subjects": "Química y Cálculo y Estructuras y Física y Bases",
+   "advice": "El Mañana tienes 7.8h de estudio acumuladas (Química y Cálculo y Estructuras y Física y Bases). Te recomendamos adelantar 1 tema hoy para aliviar ese día."
+  },
+  "totalTopicsAcrossExams": 22,
+  "completedTopicsAcrossExams": 9,
+  "savedHours": 18
+ },
+ "pace_2": [
+  {
+   "diffDays": 2.3,
+   "diffHours": 54,
+   "totalTopics": 4,
+   "completedTopics": 2,
+   "pendingTopicsCount": 2,
+   "totalStudyHoursNeeded": 4,
+   "hoursPerDay": 1.8,
+   "topicsPerDay": 0.9,
+   "daysPerTopic": 1.1,
+   "schedulePlan": [
+    {
+     "id": "g1-2",
+     "topic": "g1 tema 2",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g1-3",
+     "topic": "g1 tema 3",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 6.6,
+   "diffHours": 158,
+   "totalTopics": 5,
+   "completedTopics": 3,
+   "pendingTopicsCount": 2,
+   "totalStudyHoursNeeded": 4,
+   "hoursPerDay": 0.6,
+   "topicsPerDay": 0.3,
+   "daysPerTopic": 3.3,
+   "schedulePlan": [
+    {
+     "id": "g2-3",
+     "topic": "g2 tema 3",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    },
+    {
+     "id": "g2-4",
+     "topic": "g2 tema 4",
+     "completed": false,
+     "suggestedDate": "mar, 24 nov"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 14.4,
+   "diffHours": 345,
+   "totalTopics": 4,
+   "completedTopics": 1,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 6,
+   "hoursPerDay": 0.4,
+   "topicsPerDay": 0.2,
+   "daysPerTopic": 4.8,
+   "schedulePlan": [
+    {
+     "id": "g3-1",
+     "topic": "g3 tema 1",
+     "completed": false,
+     "suggestedDate": "sáb, 21 nov"
+    },
+    {
+     "id": "g3-2",
+     "topic": "g3 tema 2",
+     "completed": false,
+     "suggestedDate": "jue, 26 nov"
+    },
+    {
+     "id": "g3-3",
+     "topic": "g3 tema 3",
+     "completed": false,
+     "suggestedDate": "mar, 1 dic"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 24.2,
+   "diffHours": 580,
+   "totalTopics": 4,
+   "completedTopics": 1,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 6,
+   "hoursPerDay": 0.2,
+   "topicsPerDay": 0.1,
+   "daysPerTopic": 8.1,
+   "schedulePlan": [
+    {
+     "id": "g4-1",
+     "topic": "g4 tema 1",
+     "completed": false,
+     "suggestedDate": "lun, 23 nov"
+    },
+    {
+     "id": "g4-2",
+     "topic": "g4 tema 2",
+     "completed": false,
+     "suggestedDate": "mar, 1 dic"
+    },
+    {
+     "id": "g4-3",
+     "topic": "g4 tema 3",
+     "completed": false,
+     "suggestedDate": "mié, 9 dic"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 1.3,
+   "diffHours": 30,
+   "totalTopics": 3,
+   "completedTopics": 0,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 6,
+   "hoursPerDay": 4.8,
+   "topicsPerDay": 2.4,
+   "daysPerTopic": 0.4,
+   "schedulePlan": [
+    {
+     "id": "g5-0",
+     "topic": "g5 tema 0",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g5-1",
+     "topic": "g5 tema 1",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g5-2",
+     "topic": "g5 tema 2",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": true
+  },
+  {
+   "diffDays": 4.2,
+   "diffHours": 100,
+   "totalTopics": 2,
+   "completedTopics": 2,
+   "pendingTopicsCount": 0,
+   "totalStudyHoursNeeded": 0,
+   "hoursPerDay": 0,
+   "topicsPerDay": 0,
+   "daysPerTopic": 0,
+   "schedulePlan": [],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 0,
+   "diffHours": 0,
+   "totalTopics": 1,
+   "completedTopics": 0,
+   "pendingTopicsCount": 1,
+   "totalStudyHoursNeeded": 2,
+   "hoursPerDay": 2,
+   "topicsPerDay": 1,
+   "daysPerTopic": 0,
+   "schedulePlan": [
+    {
+     "id": "g7-0",
+     "topic": "g7 tema 0",
+     "completed": false,
+     "suggestedDate": "¡Examen inminente!"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 1.7,
+   "diffHours": 40,
+   "totalTopics": 1,
+   "completedTopics": 0,
+   "pendingTopicsCount": 1,
+   "totalStudyHoursNeeded": 2,
+   "hoursPerDay": 1.2,
+   "topicsPerDay": 0.6,
+   "daysPerTopic": 1.7,
+   "schedulePlan": [
+    {
+     "id": "g8-0",
+     "topic": "g8 tema 0",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": false
+  }
+ ],
+ "cross_4": {
+  "activeExamsCount": 6,
+  "todayPlan": [
+   {
+    "examId": "g5",
+    "subject": "Química",
+    "title": "P5",
+    "color": "rose",
+    "diffDays": 1.3,
+    "pendingCount": 3,
+    "urgencyScore": 2.4,
+    "priority": "urgent",
+    "priorityLabel": "Urgente",
+    "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "suggestedHoursToday": 9.5,
+    "nextTopicId": "g5-0",
+    "nextTopic": "g5 tema 0"
+   },
+   {
+    "examId": "g1",
+    "subject": "Cálculo",
+    "title": "P1",
+    "color": "indigo",
+    "diffDays": 2.3,
+    "pendingCount": 2,
+    "urgencyScore": 0.89,
+    "priority": "urgent",
+    "priorityLabel": "Urgente",
+    "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "suggestedHoursToday": 3.5,
+    "nextTopicId": "g1-2",
+    "nextTopic": "g1 tema 2"
+   },
+   {
+    "examId": "g2",
+    "subject": "Estructuras",
+    "title": "P2",
+    "color": "emerald",
+    "diffDays": 6.6,
+    "pendingCount": 2,
+    "urgencyScore": 0.3,
+    "priority": "normal",
+    "priorityLabel": "Moderado",
+    "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
+    "suggestedHoursToday": 1,
+    "nextTopicId": "g2-3",
+    "nextTopic": "g2 tema 3"
+   },
+   {
+    "examId": "g3",
+    "subject": "Física",
+    "title": "P3",
+    "color": "amber",
+    "diffDays": 14.4,
+    "pendingCount": 3,
+    "urgencyScore": 0.21,
+    "priority": "relaxed",
+    "priorityLabel": "Holgado",
+    "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+    "suggestedHoursToday": 1,
+    "nextTopicId": "g3-1",
+    "nextTopic": "g3 tema 1"
+   },
+   {
+    "examId": "g4",
+    "subject": "Bases",
+    "title": "P4",
+    "color": "purple",
+    "diffDays": 24.2,
+    "pendingCount": 3,
+    "urgencyScore": 0.12,
+    "priority": "relaxed",
+    "priorityLabel": "Holgado",
+    "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+    "suggestedHoursToday": 0.5,
+    "nextTopicId": "g4-1",
+    "nextTopic": "g4 tema 1"
+   }
+  ],
+  "totalHoursToday": 15.5,
+  "heatmapDays": [
+   {
+    "dayIndex": 0,
+    "dayName": "Hoy",
+    "formattedDate": "19 nov",
+    "hours": 15.7,
+    "loadLevel": "high",
+    "statusClass": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "contributingExams": [
+     {
+      "subject": "Química",
+      "color": "rose",
+      "hours": 9.6
+     },
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 3.6
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 1.2
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.8
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.5
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 1,
+    "dayName": "Mañana",
+    "formattedDate": "20 nov",
+    "hours": 15.7,
+    "loadLevel": "high",
+    "statusClass": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "contributingExams": [
+     {
+      "subject": "Química",
+      "color": "rose",
+      "hours": 9.6
+     },
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 3.6
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 1.2
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.8
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.5
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g5",
+      "subject": "Química",
+      "title": "P5",
+      "color": "rose",
+      "targetDate": "2026-11-20T18:00:00.000Z",
+      "createdAt": "2026-11-16T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g5-0",
+        "text": "g5 tema 0",
+        "completed": false
+       },
+       {
+        "id": "g5-1",
+        "text": "g5 tema 1",
+        "completed": false
+       },
+       {
+        "id": "g5-2",
+        "text": "g5 tema 2",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 2,
+    "dayName": "sáb",
+    "formattedDate": "21 nov",
+    "hours": 6.1,
+    "loadLevel": "high",
+    "statusClass": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+    "contributingExams": [
+     {
+      "subject": "Cálculo",
+      "color": "indigo",
+      "hours": 3.6
+     },
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 1.2
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.8
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.5
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g1",
+      "subject": "Cálculo",
+      "title": "P1",
+      "color": "indigo",
+      "targetDate": "2026-11-21T18:00:00.000Z",
+      "createdAt": "2026-11-12T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g1-0",
+        "text": "g1 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g1-1",
+        "text": "g1 tema 1",
+        "completed": true
+       },
+       {
+        "id": "g1-2",
+        "text": "g1 tema 2",
+        "completed": false
+       },
+       {
+        "id": "g1-3",
+        "text": "g1 tema 3",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 3,
+    "dayName": "dom",
+    "formattedDate": "22 nov",
+    "hours": 2.5,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 1.2
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.8
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.5
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 4,
+    "dayName": "lun",
+    "formattedDate": "23 nov",
+    "hours": 2.5,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 1.2
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.8
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.5
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g6",
+      "subject": "Historia",
+      "title": "Todo hecho",
+      "color": "sky",
+      "targetDate": "2026-11-23T16:00:00.000Z",
+      "createdAt": "2026-11-16T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g6-0",
+        "text": "g6 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g6-1",
+        "text": "g6 tema 1",
+        "completed": true
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   },
+   {
+    "dayIndex": 5,
+    "dayName": "mar",
+    "formattedDate": "24 nov",
+    "hours": 2.5,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 1.2
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.8
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.5
+     }
+    ],
+    "examsOnThisDay": [],
+    "hasExam": false
+   },
+   {
+    "dayIndex": 6,
+    "dayName": "mié",
+    "formattedDate": "25 nov",
+    "hours": 2.5,
+    "loadLevel": "medium",
+    "statusClass": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    "contributingExams": [
+     {
+      "subject": "Estructuras",
+      "color": "emerald",
+      "hours": 1.2
+     },
+     {
+      "subject": "Física",
+      "color": "amber",
+      "hours": 0.8
+     },
+     {
+      "subject": "Bases",
+      "color": "purple",
+      "hours": 0.5
+     }
+    ],
+    "examsOnThisDay": [
+     {
+      "id": "g2",
+      "subject": "Estructuras",
+      "title": "P2",
+      "color": "emerald",
+      "targetDate": "2026-11-26T02:00:00.000Z",
+      "createdAt": "2026-11-09T12:00:00.000Z",
+      "topics": [
+       {
+        "id": "g2-0",
+        "text": "g2 tema 0",
+        "completed": true
+       },
+       {
+        "id": "g2-1",
+        "text": "g2 tema 1",
+        "completed": true
+       },
+       {
+        "id": "g2-2",
+        "text": "g2 tema 2",
+        "completed": true
+       },
+       {
+        "id": "g2-3",
+        "text": "g2 tema 3",
+        "completed": false
+       },
+       {
+        "id": "g2-4",
+        "text": "g2 tema 4",
+        "completed": false
+       }
+      ],
+      "completed": false
+     }
+    ],
+    "hasExam": true
+   }
+  ],
+  "unifiedTimeline": [
+   {
+    "id": "g5-g5-0",
+    "topicId": "g5-0",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 0",
+    "completed": false,
+    "daysToAdd": 0.21666666666666667,
+    "targetTime": "2026-11-19T17:12:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g1-g1-2",
+    "topicId": "g1-2",
+    "examId": "g1",
+    "subject": "Cálculo",
+    "examTitle": "P1",
+    "color": "indigo",
+    "topicText": "g1 tema 2",
+    "completed": false,
+    "daysToAdd": 0.575,
+    "targetTime": "2026-11-20T01:48:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g5-g5-1",
+    "topicId": "g5-1",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 1",
+    "completed": false,
+    "daysToAdd": 0.65,
+    "targetTime": "2026-11-20T03:36:00.000Z",
+    "dateLabel": "jue, 19 nov",
+    "relativeLabel": "Hoy / Mañana"
+   },
+   {
+    "id": "g5-g5-2",
+    "topicId": "g5-2",
+    "examId": "g5",
+    "subject": "Química",
+    "examTitle": "P5",
+    "color": "rose",
+    "topicText": "g5 tema 2",
+    "completed": false,
+    "daysToAdd": 1.0833333333333335,
+    "targetTime": "2026-11-20T14:00:00.000Z",
+    "dateLabel": "vie, 20 nov",
+    "relativeLabel": "En ~1d"
+   },
+   {
+    "id": "g2-g2-3",
+    "topicId": "g2-3",
+    "examId": "g2",
+    "subject": "Estructuras",
+    "examTitle": "P2",
+    "color": "emerald",
+    "topicText": "g2 tema 3",
+    "completed": false,
+    "daysToAdd": 1.65,
+    "targetTime": "2026-11-21T03:36:00.000Z",
+    "dateLabel": "vie, 20 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g1-g1-3",
+    "topicId": "g1-3",
+    "examId": "g1",
+    "subject": "Cálculo",
+    "examTitle": "P1",
+    "color": "indigo",
+    "topicText": "g1 tema 3",
+    "completed": false,
+    "daysToAdd": 1.7249999999999999,
+    "targetTime": "2026-11-21T05:24:00.000Z",
+    "dateLabel": "sáb, 21 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g3-g3-1",
+    "topicId": "g3-1",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 1",
+    "completed": false,
+    "daysToAdd": 2.4,
+    "targetTime": "2026-11-21T21:36:00.000Z",
+    "dateLabel": "sáb, 21 nov",
+    "relativeLabel": "En ~2d"
+   },
+   {
+    "id": "g4-g4-1",
+    "topicId": "g4-1",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 1",
+    "completed": false,
+    "daysToAdd": 4.033333333333333,
+    "targetTime": "2026-11-23T12:48:00.000Z",
+    "dateLabel": "lun, 23 nov",
+    "relativeLabel": "En ~4d"
+   },
+   {
+    "id": "g2-g2-4",
+    "topicId": "g2-4",
+    "examId": "g2",
+    "subject": "Estructuras",
+    "examTitle": "P2",
+    "color": "emerald",
+    "topicText": "g2 tema 4",
+    "completed": false,
+    "daysToAdd": 4.949999999999999,
+    "targetTime": "2026-11-24T10:48:00.000Z",
+    "dateLabel": "mar, 24 nov",
+    "relativeLabel": "En ~5d"
+   },
+   {
+    "id": "g3-g3-2",
+    "topicId": "g3-2",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 2",
+    "completed": false,
+    "daysToAdd": 7.199999999999999,
+    "targetTime": "2026-11-26T16:48:00.000Z",
+    "dateLabel": "jue, 26 nov",
+    "relativeLabel": "En ~7d"
+   },
+   {
+    "id": "g3-g3-3",
+    "topicId": "g3-3",
+    "examId": "g3",
+    "subject": "Física",
+    "examTitle": "P3",
+    "color": "amber",
+    "topicText": "g3 tema 3",
+    "completed": false,
+    "daysToAdd": 12,
+    "targetTime": "2026-12-01T12:00:00.000Z",
+    "dateLabel": "mar, 1 dic",
+    "relativeLabel": "En ~12d"
+   },
+   {
+    "id": "g4-g4-2",
+    "topicId": "g4-2",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 2",
+    "completed": false,
+    "daysToAdd": 12.1,
+    "targetTime": "2026-12-01T14:24:00.000Z",
+    "dateLabel": "mar, 1 dic",
+    "relativeLabel": "En ~12d"
+   },
+   {
+    "id": "g4-g4-3",
+    "topicId": "g4-3",
+    "examId": "g4",
+    "subject": "Bases",
+    "examTitle": "P4",
+    "color": "purple",
+    "topicText": "g4 tema 3",
+    "completed": false,
+    "daysToAdd": 20.166666666666664,
+    "targetTime": "2026-12-09T16:00:00.000Z",
+    "dateLabel": "mié, 9 dic",
+    "relativeLabel": "En ~20d"
+   }
+  ],
+  "overloadAlert": {
+   "dayName": "Mañana",
+   "hours": 15.7,
+   "subjects": "Química y Cálculo y Estructuras y Física y Bases",
+   "advice": "El Mañana tienes 15.7h de estudio acumuladas (Química y Cálculo y Estructuras y Física y Bases). Te recomendamos adelantar 1 tema hoy para aliviar ese día."
+  },
+  "totalTopicsAcrossExams": 22,
+  "completedTopicsAcrossExams": 9,
+  "savedHours": 36
+ },
+ "pace_4": [
+  {
+   "diffDays": 2.3,
+   "diffHours": 54,
+   "totalTopics": 4,
+   "completedTopics": 2,
+   "pendingTopicsCount": 2,
+   "totalStudyHoursNeeded": 8,
+   "hoursPerDay": 3.6,
+   "topicsPerDay": 0.9,
+   "daysPerTopic": 1.1,
+   "schedulePlan": [
+    {
+     "id": "g1-2",
+     "topic": "g1 tema 2",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g1-3",
+     "topic": "g1 tema 3",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 6.6,
+   "diffHours": 158,
+   "totalTopics": 5,
+   "completedTopics": 3,
+   "pendingTopicsCount": 2,
+   "totalStudyHoursNeeded": 8,
+   "hoursPerDay": 1.2,
+   "topicsPerDay": 0.3,
+   "daysPerTopic": 3.3,
+   "schedulePlan": [
+    {
+     "id": "g2-3",
+     "topic": "g2 tema 3",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    },
+    {
+     "id": "g2-4",
+     "topic": "g2 tema 4",
+     "completed": false,
+     "suggestedDate": "mar, 24 nov"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 14.4,
+   "diffHours": 345,
+   "totalTopics": 4,
+   "completedTopics": 1,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 12,
+   "hoursPerDay": 0.8,
+   "topicsPerDay": 0.2,
+   "daysPerTopic": 4.8,
+   "schedulePlan": [
+    {
+     "id": "g3-1",
+     "topic": "g3 tema 1",
+     "completed": false,
+     "suggestedDate": "sáb, 21 nov"
+    },
+    {
+     "id": "g3-2",
+     "topic": "g3 tema 2",
+     "completed": false,
+     "suggestedDate": "jue, 26 nov"
+    },
+    {
+     "id": "g3-3",
+     "topic": "g3 tema 3",
+     "completed": false,
+     "suggestedDate": "mar, 1 dic"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 24.2,
+   "diffHours": 580,
+   "totalTopics": 4,
+   "completedTopics": 1,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 12,
+   "hoursPerDay": 0.5,
+   "topicsPerDay": 0.1,
+   "daysPerTopic": 8.1,
+   "schedulePlan": [
+    {
+     "id": "g4-1",
+     "topic": "g4 tema 1",
+     "completed": false,
+     "suggestedDate": "lun, 23 nov"
+    },
+    {
+     "id": "g4-2",
+     "topic": "g4 tema 2",
+     "completed": false,
+     "suggestedDate": "mar, 1 dic"
+    },
+    {
+     "id": "g4-3",
+     "topic": "g4 tema 3",
+     "completed": false,
+     "suggestedDate": "mié, 9 dic"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 1.3,
+   "diffHours": 30,
+   "totalTopics": 3,
+   "completedTopics": 0,
+   "pendingTopicsCount": 3,
+   "totalStudyHoursNeeded": 12,
+   "hoursPerDay": 9.6,
+   "topicsPerDay": 2.4,
+   "daysPerTopic": 0.4,
+   "schedulePlan": [
+    {
+     "id": "g5-0",
+     "topic": "g5 tema 0",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g5-1",
+     "topic": "g5 tema 1",
+     "completed": false,
+     "suggestedDate": "jue, 19 nov"
+    },
+    {
+     "id": "g5-2",
+     "topic": "g5 tema 2",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": true
+  },
+  {
+   "diffDays": 4.2,
+   "diffHours": 100,
+   "totalTopics": 2,
+   "completedTopics": 2,
+   "pendingTopicsCount": 0,
+   "totalStudyHoursNeeded": 0,
+   "hoursPerDay": 0,
+   "topicsPerDay": 0,
+   "daysPerTopic": 0,
+   "schedulePlan": [],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 0,
+   "diffHours": 0,
+   "totalTopics": 1,
+   "completedTopics": 0,
+   "pendingTopicsCount": 1,
+   "totalStudyHoursNeeded": 4,
+   "hoursPerDay": 4,
+   "topicsPerDay": 1,
+   "daysPerTopic": 0,
+   "schedulePlan": [
+    {
+     "id": "g7-0",
+     "topic": "g7 tema 0",
+     "completed": false,
+     "suggestedDate": "¡Examen inminente!"
+    }
+   ],
+   "isUrgent": false
+  },
+  {
+   "diffDays": 1.7,
+   "diffHours": 40,
+   "totalTopics": 1,
+   "completedTopics": 0,
+   "pendingTopicsCount": 1,
+   "totalStudyHoursNeeded": 4,
+   "hoursPerDay": 2.4,
+   "topicsPerDay": 0.6,
+   "daysPerTopic": 1.7,
+   "schedulePlan": [
+    {
+     "id": "g8-0",
+     "topic": "g8 tema 0",
+     "completed": false,
+     "suggestedDate": "vie, 20 nov"
+    }
+   ],
+   "isUrgent": false
+  }
+ ]
+}

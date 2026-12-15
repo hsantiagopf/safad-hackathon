@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'><circle cx='12' cy='12' r='9' stroke='%23334155' stroke-width='2'/><path d='M12 3 A9 9 0 1 1 3 12' stroke='%2338bdf8' stroke-width='2.5' stroke-linecap='round'/><circle cx='3' cy='12' r='2' fill='%2338bdf8'/><circle cx='12' cy='12' r='2' fill='%23818cf8'/></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safad</title>
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono. Se cargan sin bloquear el render
+         (media="print" + onload): una hoja externa síncrona retrasa la ejecución del bundle y
+         el primer pintado hasta que responde Google (≈300 ms con buena red, segundos con red
+         lenta o portal cautivo). Mientras llegan se usan las fuentes del sistema de --font-sans/--font-mono. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  </head>
+  <body class="bg-surface-base text-slate-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-200 min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

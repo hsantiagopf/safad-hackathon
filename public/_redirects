@@ -1,0 +1,3 @@
+# SPA: cualquier ruta (p. ej. /callback de Spotify) sirve index.html.
+# netlify.toml hace lo mismo, pero no se aplica al subir dist/ a mano (Netlify Drop).
+/*    /index.html    200

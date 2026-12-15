@@ -1,0 +1,261 @@
+.nn {
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  --edge: #222d3e;
+  --mut: #a1b0c6;
+}
+.nn h1,
+.nn h2,
+.nn h3 {
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -0.035em;
+}
+.nn h1 {
+  font-size: clamp(22px, 3vw, 30px);
+}
+.nn h2 {
+  font-size: 19px;
+}
+.nn h3 {
+  font-size: 16px;
+}
+.nn small,
+.nn p,
+.nn summary {
+  color: var(--mut);
+}
+.nn small {
+  font-size: 12px;
+  display: block;
+}
+.nn summary,
+.nn button {
+  cursor: pointer;
+}
+.nn button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.nn button:hover:enabled {
+  filter: brightness(1.16);
+  background-color: #ffffff0b;
+}
+.nn :focus-visible {
+  outline: 2px solid #b4a6ff;
+  outline-offset: 3px;
+}
+.nn-card,
+.nn-hero {
+  background: #0f151f;
+  border: 1px solid var(--edge);
+  border-radius: 19px;
+  padding: clamp(16px, 2vw, 23px);
+  min-width: 0;
+}
+.nn-hero {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 90% 55%, #25204f, transparent 61%), linear-gradient(115deg, #171d32, #101525);
+  border-color: #35395b;
+  padding: clamp(18px, 3vw, 30px);
+}
+.nn-hero h2 {
+  font-size: clamp(23px, 3vw, 30px);
+  margin: 16px 0 8px;
+}
+.nn-hero p {
+  max-width: 68%;
+  line-height: 1.65;
+  color: #c5cfe2;
+}
+.nn-graph {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 45%;
+  height: 100%;
+  z-index: -1;
+  mask-image: linear-gradient(to right, transparent, #000 70%);
+}
+.nn-main,
+.nn-btn,
+.nn-row,
+.nn-line,
+.nn-icon {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.nn-main,
+.nn-btn {
+  padding: 10px 14px;
+  border-radius: 11px;
+  min-height: 43px;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 650;
+}
+.nn-btn {
+  background: #161e2b;
+  border: 1px solid #303a50;
+}
+.nn-btn[aria-pressed='true'] {
+  border-color: #9783ea;
+  background: #302b53;
+}
+.nn-main {
+  background: linear-gradient(105deg, #b19afa, #8e9aff);
+  color: #10132b;
+  font-weight: 800;
+  padding: 12px 18px;
+}
+.nn-line,
+.nn-row {
+  justify-content: space-between;
+}
+.nn-row {
+  min-height: 50px;
+  text-align: left;
+  padding: 14px 0;
+  width: 100%;
+  border-bottom: 1px solid var(--edge);
+}
+.nn-row:last-child {
+  border: 0;
+}
+.nn-icon {
+  flex-shrink: 0;
+  justify-content: center;
+  background: color-mix(in srgb, var(--ink) 11%, transparent);
+  color: var(--ink);
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+}
+.nn-line > * {
+  min-width: 0;
+}
+.nn-row b {
+  display: block;
+}
+.nn-row svg {
+  flex-shrink: 0;
+}
+.nn label {
+  display: block;
+  font-weight: 550;
+  margin: 10px 0;
+}
+.nn input:not([type='checkbox']),
+.nn textarea,
+.nn select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-height: 44px;
+  color-scheme: dark;
+  background: #090f19;
+  border: 1px solid #38455a;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 6px;
+}
+.nn input[type='checkbox'] {
+  width: 17px;
+  height: 17px;
+  vertical-align: middle;
+  accent-color: #9382f6;
+}
+.nn progress {
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  border: 0;
+  display: block;
+  margin: 10px 0;
+  background: #263044;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.nn progress::-webkit-progress-bar {
+  background: #263044;
+}
+.nn progress::-webkit-progress-value {
+  background: var(--ink, #a495fa);
+  border-radius: 6px;
+}
+.nn progress::-moz-progress-bar {
+  background: var(--ink, #a495fa);
+}
+.nn-day {
+  border-radius: 12px;
+  color: var(--mut);
+  font-size: 12px;
+  min-height: 74px;
+}
+.nn-day b {
+  display: block;
+  color: white;
+  font-size: 14px;
+  margin: 5px 0;
+}
+.nn-day[aria-pressed='true'] {
+  background: #35315c;
+  box-shadow: inset 0 0 0 1px #7167bc;
+  color: white;
+}
+.nn-day i {
+  display: block;
+  border-radius: 50%;
+  background: #ada2f4;
+  width: 5px;
+  height: 5px;
+  margin: auto;
+}
+.nn-dialog {
+  margin: auto;
+  width: min(540px, 94vw);
+  max-height: 90dvh;
+  background: #0f151f;
+  color: #f1f5f9;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #303a50;
+}
+.nn-dialog::backdrop {
+  background: #02050cbb;
+  backdrop-filter: blur(5px);
+}
+@media (max-width: 720px) {
+  .nn-hero p {
+    max-width: 92%;
+  }
+  .nn-graph {
+    opacity: 0.48;
+  }
+  .nn-graph text {
+    display: none;
+  }
+  .nn-main,
+  .nn-btn {
+    padding: 10px;
+    font-size: 12px;
+  }
+  .nn-row {
+    font-size: 13px;
+  }
+  .nn h2 {
+    font-size: 17px;
+  }
+  .nn-dialog {
+    padding: 15px;
+  }
+  .nn input,
+  .nn textarea {
+    font-size: 16px;
+  }
+}

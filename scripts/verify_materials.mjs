@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import { extractMaterials } from '../src/domain/materials.js';
+import { draftSyllabus, validatePlan } from '../src/domain/syllabus.js';
+const f = new File(['Límites\nFunciones'], 'clase.txt');
+const result = await extractMaterials([f, new File(['bad'], 'scan.pdf'), new File(['bad'], 'x.docx')]);
+assert.equal(result.valid[0].text, 'Límites\nFunciones');
+assert.equal(result.errors.length, 2);
+assert.equal((await extractMaterials(Array(6).fill(f))).valid.length, 0);
+assert.ok(draftSyllabus({ name: 'Cálculo diferencial' }).units.length >= 4);
+assert.ok(draftSyllabus({ name: 'Griego' }).provisional);
+assert.throws(() => validatePlan([{ label: 'A', objective: 'B', minutes: 25, after: [0] }], 0));
+console.log('OK lote parcial, límite, plantillas y ciclos');

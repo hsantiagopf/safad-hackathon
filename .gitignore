@@ -1,0 +1,38 @@
+# Dependencias
+node_modules/
+
+# Salidas de compilación y despliegue
+dist/
+dist-neural/
+.amplify/
+.netlify/
+
+# Binarios
+*.exe
+*.zip
+
+# Logs y archivos de sistema
+*.log
+.Rhistory
+.DS_Store
+Thumbs.db
+
+# Variables de entorno y secretos (nunca al repositorio)
+.env
+.env.local
+.env.*.local
+.secrets/
+.aws/
+
+# Configuración local de herramientas de agentes
+.claude/
+.agents/
+.superpowers/
+opencode.json
+
+# Historial interno del proyecto (se conserva fuera del repo público)
+PROJECT_LOG.md
+
+# Copias de seguridad de editores/herramientas
+*.bak
+*.safad.gz

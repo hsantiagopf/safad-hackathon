@@ -1,0 +1,20 @@
+import {readFileSync} from 'node:fs';
+const ref=Ref=>({Ref}), sub=s=>({'Fn::Sub':s}), arn=name=>({'Fn::GetAtt':[name,'Arn']});
+const R={}, add=(id,type,Properties)=>R[id]={Type:'AWS::'+type,Properties};
+add('Pool','Cognito::UserPool',{UserPoolName:'safad-preview',UsernameAttributes:['email'],AutoVerifiedAttributes:['email'],AccountRecoverySetting:{RecoveryMechanisms:[{Name:'verified_email',Priority:1}]},AdminCreateUserConfig:{AllowAdminCreateUserOnly:false},Policies:{PasswordPolicy:{MinimumLength:12,RequireUppercase:true,RequireLowercase:true,RequireNumbers:true,RequireSymbols:true}}});
+add('Client','Cognito::UserPoolClient',{UserPoolId:ref('Pool'),GenerateSecret:false,ExplicitAuthFlows:['ALLOW_USER_PASSWORD_AUTH','ALLOW_REFRESH_TOKEN_AUTH'],PreventUserExistenceErrors:'ENABLED',AccessTokenValidity:1,IdTokenValidity:1});
+add('Files','S3::Bucket',{PublicAccessBlockConfiguration:{BlockPublicAcls:true,IgnorePublicAcls:true,BlockPublicPolicy:true,RestrictPublicBuckets:true}});
+add('Index','DynamoDB::Table',{BillingMode:'PAY_PER_REQUEST',AttributeDefinitions:[{AttributeName:'id',AttributeType:'S'}],KeySchema:[{AttributeName:'id',KeyType:'HASH'}]});
+for(const id of ['Files','Index','Pool']) Object.assign(R[id],{DeletionPolicy:'RetainExceptOnCreate',UpdateReplacePolicy:'Retain'});
+add('Api','ApiGatewayV2::Api',{Name:'safad-preview',ProtocolType:'HTTP',CorsConfiguration:{AllowOrigins:['https://preview-i5ux--safad-hackathon.amplify.app'],AllowHeaders:['authorization','content-type'],AllowMethods:['GET','PUT','POST']}});
+add('Stage','ApiGatewayV2::Stage',{ApiId:ref('Api'),StageName:'$default',AutoDeploy:true,DefaultRouteSettings:{ThrottlingBurstLimit:5,ThrottlingRateLimit:2}});
+add('Auth','ApiGatewayV2::Authorizer',{Name:'Safad',ApiId:ref('Api'),AuthorizerType:'JWT',IdentitySource:['$request.header.Authorization'],JwtConfiguration:{Audience:[ref('Client')],Issuer:sub('https://cognito-idp.us-east-2.amazonaws.com/${Pool}')}});
+add('Backup','Serverless::Function',{Runtime:'python3.13',Handler:'index.handler',Timeout:27,MemorySize:256,InlineCode:readFileSync(new URL('backup.py',import.meta.url),'utf8'),Environment:{Variables:{TABLE:ref('Index'),BUCKET:ref('Files')}},Policies:[{Statement:[{Effect:'Allow',Action:'bedrock:InvokeModel',Resource:'arn:aws:bedrock:us-east-2::foundation-model/qwen.qwen3-next-80b-a3b'},{Effect:'Allow',Action:['dynamodb:GetItem','dynamodb:PutItem','dynamodb:UpdateItem'],Resource:arn('Index')},{Effect:'Allow',Action:['s3:GetObject','s3:PutObject','s3:DeleteObject'],Resource:sub('${Files.Arn}/*')}]}]});
+add('Invoke','Lambda::Permission',{Action:'lambda:InvokeFunction',FunctionName:ref('Backup'),Principal:'apigateway.amazonaws.com',SourceArn:sub('arn:aws:execute-api:us-east-2:${AWS::AccountId}:${Api}/*/*/backup')});
+add('Integration','ApiGatewayV2::Integration',{ApiId:ref('Api'),IntegrationType:'AWS_PROXY',IntegrationUri:arn('Backup'),PayloadFormatVersion:'2.0'});
+for(const verb of ['GET','PUT','POST']) add(verb+'Route','ApiGatewayV2::Route',{ApiId:ref('Api'),RouteKey:verb+(verb==='POST'?' /coach':' /backup'),AuthorizationType:'JWT',AuthorizerId:ref('Auth'),AuthorizationScopes:['aws.cognito.signin.user.admin'],Target:sub('integrations/${Integration}')});
+add('InvokeCoach','Lambda::Permission',{...R.Invoke.Properties,SourceArn:sub(R.Invoke.Properties.SourceArn['Fn::Sub'].replace('/*/*/backup','/*/POST/coach'))});
+add('AiRoute','ApiGatewayV2::Route',{ApiId:ref('Api'),RouteKey:'POST /ai',AuthorizationType:'JWT',AuthorizerId:ref('Auth'),AuthorizationScopes:['aws.cognito.signin.user.admin'],Target:sub('integrations/${Integration}')});
+add('InvokeAi','Lambda::Permission',{...R.Invoke.Properties,SourceArn:sub(R.Invoke.Properties.SourceArn['Fn::Sub'].replace('/*/*/backup','/*/POST/ai'))});
+console.log(JSON.stringify({AWSTemplateFormatVersion:'2010-09-09',Transform:'AWS::Serverless-2016-10-31',Resources:R,Outputs:{PoolId:{Value:ref('Pool')},ClientId:{Value:ref('Client')},Endpoint:{Value:{'Fn::GetAtt':['Api','ApiEndpoint']}}}}));
+

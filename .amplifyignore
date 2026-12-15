@@ -1,0 +1,17 @@
+.agents/
+.secrets/
+.superpowers/
+.amplify/
+.claude/
+.aws/
+.env*
+*.log
+*.zip
+*.safad.gz
+*.exe
+docs/
+launcher/
+PROJECT_LOG.md
+README.md
+netlify.toml
+opencode.json
